@@ -4,11 +4,11 @@
 
 <footer>
 	<div class="webring">
-		<a href="https://ring.seggs.lol/redirect?from=kinetictactic&dir=prev"><MoveLeft size={24} /></a>
-		<a class="threadlocked" href="https://ring.seggs.lol"
-			>thread<span class="highlight">locked</span></a
+		<a href="https://codingclub.in/webring/prev/kinetictactic"><MoveLeft size={24} /></a>
+		<a class="threadlocked" href="https://codingclub.in/webring"
+			>Coding Club <span class="highlight"> IITG </span> </a
 		>
-		<a href="https://ring.seggs.lol/redirect?from=kinetictactic&dir=next"><MoveRight size={24} /></a
+		<a href="https://codingclub.in/webring/next/kinetictactic"><MoveRight size={24} /></a
 		>
 	</div>
 
